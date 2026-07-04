@@ -6,6 +6,8 @@
 
 ### CoverFlow layouts, skins & backgrounds for the **Aurora Dashboard** on modded Xbox 360
 
+[![Downloads](https://img.shields.io/github/downloads/StonedModder/Aurora-Coverflow-Layouts/total?style=for-the-badge&logo=github&label=Downloads&color=107C10)](../../releases)
+[![Latest Release](https://img.shields.io/github/v/release/StonedModder/Aurora-Coverflow-Layouts?style=for-the-badge&color=3ad13a)](../../releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Xbox_360-107C10?style=for-the-badge&logo=xbox&logoColor=white)](https://en.wikipedia.org/wiki/Xbox_360)
 [![Dashboard](https://img.shields.io/badge/Dashboard-Aurora-3ad13a?style=for-the-badge)](https://www.aurora.re/)
 [![Layouts](https://img.shields.io/badge/CoverFlow_Layouts-47-blueviolet?style=for-the-badge)](Aurora/Media/Layouts)
