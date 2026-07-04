@@ -1,0 +1,12 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives / packaging artifacts (releases are built separately)
+*.zip
+*.7z
+*.rar
+
+# Scripts / tooling should never live in this content repo
+*.py

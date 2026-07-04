@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-label="Aurora Coverflow Layouts">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0a0f0a"/>
+      <stop offset="0.55" stop-color="#0d160d"/>
+      <stop offset="1" stop-color="#050805"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#107C10"/>
+      <stop offset="0.4" stop-color="#3ad13a"/>
+      <stop offset="0.7" stop-color="#16b0a8"/>
+      <stop offset="1" stop-color="#2f8cff"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1c2a1c"/>
+      <stop offset="1" stop-color="#0e150e"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+
+  <!-- aurora glow band -->
+  <ellipse cx="360" cy="70" rx="520" ry="120" fill="url(#aurora)" opacity="0.10" filter="url(#soft)"/>
+  <ellipse cx="900" cy="300" rx="480" ry="140" fill="#2f8cff" opacity="0.06" filter="url(#soft)"/>
+
+  <!-- coverflow row (right side) -->
+  <g transform="translate(880,180)">
+    <!-- far left cover -->
+    <g transform="translate(-250,0) skewY(14) scale(0.82)" opacity="0.5">
+      <rect x="-70" y="-95" width="140" height="190" rx="8" fill="url(#cover)" stroke="#2f6f2f" stroke-width="1.5"/>
+      <rect x="-70" y="-95" width="140" height="70" rx="8" fill="url(#glass)"/>
+    </g>
+    <!-- left cover -->
+    <g transform="translate(-140,0) skewY(9) scale(0.92)" opacity="0.75">
+      <rect x="-72" y="-100" width="144" height="200" rx="9" fill="url(#cover)" stroke="#3a9a3a" stroke-width="1.5"/>
+      <rect x="-72" y="-100" width="144" height="74" rx="9" fill="url(#glass)"/>
+      <rect x="-52" y="30" width="104" height="8" rx="4" fill="#3ad13a" opacity="0.5"/>
+    </g>
+    <!-- center hero cover -->
+    <g transform="translate(0,0)">
+      <rect x="-88" y="-120" width="176" height="240" rx="12" fill="url(#cover)" stroke="#3ad13a" stroke-width="2.5"/>
+      <rect x="-88" y="-120" width="176" height="90" rx="12" fill="url(#glass)"/>
+      <circle cx="0" cy="-30" r="34" fill="none" stroke="url(#aurora)" stroke-width="6"/>
+      <path d="M -14 -30 L 12 -46 L 12 -14 Z" fill="#3ad13a"/>
+      <rect x="-60" y="40" width="120" height="10" rx="5" fill="#3ad13a" opacity="0.85"/>
+      <rect x="-60" y="62" width="86" height="8" rx="4" fill="#16b0a8" opacity="0.6"/>
+      <!-- reflection -->
+      <g transform="translate(0,262) scale(1,-1)" opacity="0.18">
+        <rect x="-88" y="-120" width="176" height="120" rx="12" fill="#3ad13a"/>
+      </g>
+    </g>
+    <!-- right cover -->
+    <g transform="translate(140,0) skewY(-9) scale(0.92)" opacity="0.75">
+      <rect x="-72" y="-100" width="144" height="200" rx="9" fill="url(#cover)" stroke="#2f8cff" stroke-width="1.5"/>
+      <rect x="-72" y="-100" width="144" height="74" rx="9" fill="url(#glass)"/>
+      <rect x="-52" y="30" width="104" height="8" rx="4" fill="#2f8cff" opacity="0.5"/>
+    </g>
+    <!-- far right cover -->
+    <g transform="translate(250,0) skewY(-14) scale(0.82)" opacity="0.5">
+      <rect x="-70" y="-95" width="140" height="190" rx="8" fill="url(#cover)" stroke="#2c5f8f" stroke-width="1.5"/>
+      <rect x="-70" y="-95" width="140" height="70" rx="8" fill="url(#glass)"/>
+    </g>
+  </g>
+
+  <!-- text block (left) -->
+  <g transform="translate(80,150)" font-family="Segoe UI, Arial, sans-serif">
+    <text x="0" y="0" font-size="58" font-weight="800" fill="#ffffff" letter-spacing="-1">Aurora</text>
+    <text x="0" y="58" font-size="58" font-weight="800" letter-spacing="-1">
+      <tspan fill="url(#aurora)">Coverflow</tspan><tspan fill="#ffffff"> Layouts</tspan>
+    </text>
+    <text x="2" y="98" font-size="20" font-weight="500" fill="#8fb98f" letter-spacing="0.5">CoverFlow layouts · skins · backgrounds for the Aurora Dashboard</text>
+    <g transform="translate(2,120)">
+      <rect x="0" y="0" width="150" height="28" rx="14" fill="#107C10" opacity="0.18" stroke="#3ad13a" stroke-width="1"/>
+      <text x="75" y="19" font-size="13" font-weight="700" fill="#3ad13a" text-anchor="middle">XBOX 360 · JTAG/RGH</text>
+    </g>
+  </g>
+
+  <!-- bottom accent line -->
+  <rect x="0" y="356" width="1280" height="4" fill="url(#aurora)"/>
+</svg>
